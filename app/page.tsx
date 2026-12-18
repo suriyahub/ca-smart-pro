@@ -4,7 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 
 const supabase = createClient(
   "https://rurcepldesqhaeobktmj.supabase.co",
-  "YOUR_SUPABASE_KEY_HERE"
+  "sb_publishable_IdQXJgBEGbWJNiLwhC2LkQ_1mV2hzXk"
 );
 
 export default function Home() {
